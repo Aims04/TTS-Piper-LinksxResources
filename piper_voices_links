@@ -1,0 +1,2 @@
+with the normal zip file of piper we need to download another voics json n .onnx file for it to work 
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/lessac/medium #lessac voice, may choose voice accordingly.
